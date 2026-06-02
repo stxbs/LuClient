@@ -20,5 +20,3 @@ LuClient's auth code should:
 - Use OAuth tokens only for login and Minecraft account verification.
 - Verify the connected Minecraft profile through Minecraft services.
 - Store only the local account/session data needed for the selected profile, if persistent login is enabled.
-
-This repo is meant to show the authentication approach without exposing private project files or copyrighted Minecraft code.
