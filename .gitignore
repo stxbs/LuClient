@@ -1,0 +1,14 @@
+.env
+*.env
+secrets.*
+config.local.*
+tokens.*
+*.key
+*.pem
+build/
+out/
+target/
+node_modules/
+.gradle/
+.idea/
+.vscode/
