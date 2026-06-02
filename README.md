@@ -1,33 +1,35 @@
 # LuClient OAuth Review
 
-LuClient is a Minecraft client project. This repo exists for public OAuth review and only includes documentation plus LuClient-owned authentication notes/code.
+This repository contains documentation related to LuClient's Microsoft account authentication flow.
 
-It does not include Minecraft source code, decompiled Minecraft classes, Mojang assets, private launcher files, tokens, secrets, or production config.
+LuClient uses Microsoft OAuth to allow users to securely sign in with their Microsoft account and verify account ownership. Authentication is handled through Microsoft's official sign-in experience, and users enter their credentials directly on Microsoft's login pages.
 
-## What LuClient Uses Microsoft OAuth For
+## Purpose of OAuth
 
-LuClient uses Microsoft OAuth so players can sign in with the Microsoft account connected to their Minecraft profile. The login flow is used to confirm the account and get the Minecraft profile information needed to launch the client as that player.
+The authentication flow is used to:
 
-Players sign in on Microsoft's own login page. LuClient does not collect Microsoft passwords.
+* Sign users into the application.
+* Verify account ownership.
+* Retrieve the account information required to identify the authenticated user.
 
-## What's In This Repo
+LuClient does not collect or store Microsoft account passwords.
 
-- Login-flow documentation.
-- Privacy and terms pages.
-- Notes for LuClient-owned OAuth/authentication code.
+## Repository Contents
 
-## What's Not In This Repo
+This repository includes:
 
-- Minecraft source code or assets.
-- Decompiled Minecraft files.
-- Mojang or Microsoft copyrighted game content.
-- Access tokens, refresh tokens, client secrets, private keys, `.env` files, or production config.
-- Anything designed to bypass Microsoft, Mojang, Xbox, or Minecraft authentication.
+* Authentication flow documentation.
+* Privacy policy and terms.
+* Notes related to the application's authentication implementation.
 
 ## Permissions
 
-LuClient only requests the permissions needed for login and Minecraft account verification. The OAuth flow is not used to collect passwords or unrelated account data.
+LuClient only requests the permissions required for user authentication and account verification.
+
+## Privacy
+
+Information about data usage, storage, and account-related information can be found in the Privacy Policy included in this repository.
 
 ## Affiliation
 
-LuClient is an independent project and is not affiliated with Mojang, Microsoft, Xbox, or Minecraft.
+LuClient is an independent software project and is not affiliated with or endorsed by Microsoft.
