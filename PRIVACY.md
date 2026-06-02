@@ -38,7 +38,7 @@ LuClient talks to Microsoft, Xbox Live, and Minecraft services during login. LuC
 
 Users can request deletion instructions or removal of LuClient-stored account data by emailing:
 
-myemail@example.com
+aplukas330@gmail.com
 
 Users can also remove local account data themselves by deleting LuClient's local account storage from their device.
 
@@ -46,4 +46,4 @@ Users can also remove local account data themselves by deleting LuClient's local
 
 For privacy questions, contact:
 
-myemail@example.com
+aplukas330@gmail.com
